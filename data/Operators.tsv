@@ -60,6 +60,7 @@ Broca	Guard	5	CEN-X	7-8	Sugar Lump×7｜Grindstone×13	Paradox
 Bryophyta	Guard	5	INS-X	9-3	Refined Solvent×7｜Aketon×15	Paradox
 Bubble	Defender	4	PRO-X	4-6	Coagulating Gel×16｜Loxic Kohl×8	Paradox
 Cairn	Defender	5	PRP-X	TW-7	Orirock Concentration×9｜Coagulating Gel×11
+Caleido	Defender	5	PRP-X	BB-4	Chiral Refractor×8｜Incandescent Alloy×15
 Cantabile	Vanguard	5	AGE-Y	5-3	Incandescent Alloy Block×7｜Loxic Kohl×18	Paradox
 Caper	Sniper	4	LPS-X	4-2	Integrated Device×11｜Aggregate Cyclicene×7	Paradox
 Carnelian	Caster	6	PLX-X	7-3	D32 Steel×4｜RMA70-24×7	Paradox
@@ -220,7 +221,7 @@ Kirara	Specialist	5	AMB-X	3-1	Incandescent Alloy Block×7｜Integrated Device×1
 Kirin R Yato	Specialist	6	EXE-X	3-7	Nucleic Crystal Sinter×3｜Keton Colloid×6
 Kirin R Yato	Specialist	6	EXE-Y	FC-5	Nucleic Crystal Sinter×3｜Keton Colloid×6
 Kjera	Caster	5	FUN-Y	BI-7	Grindstone Pentahydrate×8｜Incandescent Alloy×13	Paradox
-Kroos the Keen Glint	Sniper	5	MAR-X	3-8	Crystalline Circuit×7｜Oriron Cluster×10
+Kroos the Keen Glint	Sniper	5	MAR-X	3-8	Crystalline Circuit×7｜Oriron Cluster×10	Paradox
 La Pluma	Guard	5	REA-X	11-6	Keton Colloid×7｜Manganese Ore×13	Paradox
 Laios	Guard	5	DRE-Y	2-4	Oriron Block×7｜Transmuted Salt×10
 Lappland	Guard	5	LOR-X	4-7	Optimized Device×6｜Oriron Cluster×10
@@ -230,6 +231,7 @@ Lee	Specialist	6	MER-X	3-1	Polymerization Preparation×4｜White Horse Kohl×9	P
 Lee	Specialist	6	MER-Y	IW-EX-1	Polymerization Preparation×4｜White Horse Kohl×9	Paradox
 Leizi	Caster	5	CHA-X	S3-6	RMA70-24×7｜Coagulating Gel×13	Paradox
 Leizi the Thunderbringer	Guard	6	LIB-X	DV-7	Crystalline Electronic Unit×4｜Polymerized Gel×8
+Lemuen	Sniper	6	DEA-X	MT-6	Polymerization Preparation×4｜Incandescent Alloy Block×7
 Lemuen	Sniper	6	DEA-Y	13-13	Polymerization Preparation×4｜Incandescent Alloy Block×7
 Leonhardt	Caster	5	SPC-X	3-5	Keton Colloid×7｜Loxic Kohl×15	Paradox
 Lessing	Guard	6	DRE-X	7-11	Crystalline Electronic Unit×4｜Cyclicene Prefab×5	Paradox
@@ -254,6 +256,7 @@ Manticore	Specialist	5	AMB-X	1-9	Manganese Trihydrate×8｜Sugar Pack×12	Parado
 Mantra	Caster	6	PRI-X	FC-5	Nucleic Crystal Sinter×4｜Incandescent Alloy Block×2
 Marcille	Caster	6	SPC-Y	5-10	Nucleic Crystal Sinter×4｜Grindstone Pentahydrate×2
 Matoimaru	Guard	4	DRE-Y	S2-10	Aketon×16｜Sugar Pack×10	Paradox
+Matsukiri	Vanguard	5	CSR-X	AT-2	Transmuted Salt Agglomerate×7｜Incandescent Alloy×17	Paradox
 Matterhorn	Defender	4	PRO-Y	3-6	Manganese Ore×14｜Integrated Device×7	Paradox
 May	Sniper	4	MAR-X	4-4	Oriron Cluster×14｜Polyester Pack×12	Paradox
 Mayer	Supporter	5	SUM-X	2-9	Oriron Block×6｜RMA70-12×11	Paradox
@@ -269,6 +272,7 @@ Mizuki	Specialist	6	AMB-Y	4-5	Polymerization Preparation×4｜Crystalline Circui
 Młynar	Guard	6	LIB-X	11-15	D32 Steel×4｜Incandescent Alloy Block×5
 Mon3tr	Medic	6	XAH-X	7-15	Crystalline Electronic Unit×4｜Orirock Concentration×2
 Morgan	Guard	5	DRE-X	4-5	Cutting Fluid Solution×8｜Transmuted Salt×11	Paradox
+Morpheus	Caster	6	SOC-X	11-18	Polymerization Preparation×4｜Transmuted Salt Agglomerate×6
 Mostima	Caster	6	SPC-X	DM-3	Bipolar Nanoflake×4｜Grindstone Pentahydrate×7	Paradox
 Mostima	Caster	6	SPC-Y	CB-5	Bipolar Nanoflake×4｜Grindstone Pentahydrate×7	Paradox
 Mountain	Guard	6	FGT-X	LE-5	Crystalline Electronic Unit×4｜Polymerized Gel×8	Paradox
@@ -301,6 +305,7 @@ Nyamu Yūtenji	Guard	5	HAM-X	ZT-4	Refined Solvent×7｜RMA70-12×12
 Nymph	Caster	6	PRI-X	14-7	Polymerization Preparation×4｜Optimized Device×5	Paradox
 Nymph	Caster	6	PRI-Y	11-13	Polymerization Preparation×4｜Optimized Device×5	Paradox
 Odda	Guard	5	HAM-X	S3-6	Manganese Trihydrate×7｜Fuscous Fiber×13
+Olga	Guard	5	INS-X	3-8	Energy Accumulation Motor Unit×7｜Polyester Pack×18
 Pallas	Guard	6	INS-X	3-6	Crystalline Electronic Unit×4｜White Horse Kohl×6
 Pallas	Guard	6	INS-Y	4-3	Crystalline Electronic Unit×4｜White Horse Kohl×6
 Paprika	Medic	5	XAH-X	3-5	Orirock Concentration×8｜Integrated Device×12	Paradox
@@ -342,6 +347,7 @@ Record Keeper	Medic	5	PHY-X	HS-5	Crystalline Circuit×7｜Orirock Cluster×16
 Reed	Vanguard	5	CHG-Y	9-5	Orirock Concentration×9｜Manganese Ore×12	Paradox
 Reed the Flame Shadow	Medic	6	INC-X	11-6	Nucleic Crystal Sinter×3｜Orirock Concentration×9
 Reed the Flame Shadow	Medic	6	INC-Y	EA-EX-1	Nucleic Crystal Sinter×3｜Orirock Concentration×9
+Renature	Medic	5	INC-X	DM-EX-3	Incandescent Alloy Block×8｜Semi-Synthetic Solvent×10
 Ripresa	Caster	5	SPC-Y	3-5	Orirock Concentration×8｜Fuscous Fiber×14
 Roberta	Supporter	4	CRA-X	3-8	Semi-Synthetic Solvent×14｜Integrated Device×7	Paradox
 Robin	Specialist	5	TRP-Y	BI-EX-2	Incandescent Alloy Block×8｜Aketon×11	Paradox
@@ -384,6 +390,7 @@ Silence	Medic	5	PHY-Y	4-8	Keton Colloid×7｜Orirock Cluster×18	Paradox
 Silence the Paradigmatic	Supporter	6	BLS-X	6-3	Crystalline Electronic Unit×3｜RMA70-24×6
 Silence the Paradigmatic	Supporter	6	BLS-Y	WB-5	Crystalline Electronic Unit×3｜RMA70-24×6
 SilverAsh	Guard	6	LOR-X	BI-7	D32 Steel×4｜White Horse Kohl×6	Paradox
+SilverAsh the Reignfrost	Vanguard	6	CSR-X	BI-7	Crystalline Electronic Unit×4｜Crystalline Circuit×2
 Skadi	Guard	6	DRE-X	GT-4	D32 Steel×4｜Orirock Concentration×9	Paradox
 Skadi	Guard	6	DRE-Y	GT-6	D32 Steel×4｜Orirock Concentration×9	Paradox
 Skadi the Corrupting Heart	Supporter	6	BAR-X	SV-5 (Under Tides)	Polymerization Preparation×4｜Grindstone Pentahydrate×5
@@ -399,7 +406,7 @@ Specter the Unchained	Specialist	6	PUM-Y	S4-1	Polymerization Preparation×4｜Ke
 Spuria	Specialist	5	GEE-X	DM-2	Crystalline Circuit×7｜Compound Cutting Fluid×9	Paradox
 Stainless	Supporter	6	CRA-X	11-6	Polymerization Preparation×4｜Refined Solvent×6	Paradox
 Stainless	Supporter	6	CRA-Y	9-6	Polymerization Preparation×4｜Refined Solvent×6	Paradox
-Surfer	Vanguard	5	AGE-X	3-5	Oriron Block×6｜Integrated Device×11
+Surfer	Vanguard	5	AGE-X	3-5	Oriron Block×6｜Integrated Device×11	Paradox
 Surtr	Guard	6	AFT-X	3-8	Polymerization Preparation×4｜Keton Colloid×5
 Surtr	Guard	6	AFT-Y	RS-7	Polymerization Preparation×4｜Keton Colloid×5
 Sussurro	Medic	4	PHY-X	4-7	RMA70-12×10｜Loxic Kohl×13	Paradox
@@ -411,12 +418,14 @@ Swire the Elegant Wit	Specialist	6	MER-Y	11-16	D32 Steel×4｜White Horse Kohl×
 Tachanka	Guard	5	SWO-X	S2-3	RMA70-24×7｜Coagulating Gel×12
 Tecno	Caster	5	SOC-Y	DH-6	Incandescent Alloy Block×7｜Coagulating Gel×14	Paradox
 Tequila	Guard	5	LIB-X	7-11	Optimized Device×5｜Grindstone×11	Paradox
+Territoriya	Specialist	6	AMB-X	WB-8	Crystalline Electronic Unit×4｜Crystalline Circuit×2
 Texas	Vanguard	5	SOL-Y	CB-3	Polyester Lump×8｜Orirock Cluster×16	Paradox
 Texas the Omertosa	Specialist	6	EXE-X	5-3	Bipolar Nanoflake×4｜Oriron Block×7
 Texas the Omertosa	Specialist	6	EXE-Y	CB-8	Bipolar Nanoflake×4｜Oriron Block×7
 Thorns	Guard	6	LOR-X	SV-6 (Under Tides)	Polymerization Preparation×4｜Oriron Block×6	Paradox
 Thorns	Guard	6	LOR-Δ	7-2	Polymerization Preparation×4｜Oriron Block×6	Paradox
 Thorns the Lodestar	Specialist	6	ALC-X	OF-7	Polymerization Preparation×4｜Refined Solvent×7
+Thorns the Lodestar	Specialist	6	ALC-Y	EP-4	Polymerization Preparation×4｜Refined Solvent×7
 Thumpy	Defender	6	PRP-X	MN-EX-4	Nucleic Crystal Sinter×4｜Solidified Fiber Board×2
 Timeslot	Caster	5	FUN-X	CB-6	Oriron Block×7｜Integrated Device×9
 Tin Man	Specialist	5	ALC-X	4-3	Keton Colloid×7｜Orirock Cluster×18	Paradox
@@ -478,5 +487,6 @@ Yu	Defender	6	PRP-X	WR-4	D32 Steel×4｜Incandescent Alloy Block×5	Paradox
 Yukari Takeba	Supporter	5	RAN-X	4-1	Cutting Fluid Solution×8｜Manganese Ore×14
 Zima	Vanguard	5	SOL-X	1-5	Sugar Lump×7｜RMA70-12×11	Paradox
 Zima the Raging Tide	Guard	6	HAM-X	16-6	Polymerization Preparation×4｜Refined Solvent×7
+Zinogre S Catapult	Guard	5	MCN-X	S3-5	Chiral Refractor×8｜Manganese Ore×12
 Zuo Le	Guard	6	SBL-X	WB-5	Polymerization Preparation×4｜White Horse Kohl×8
 Zuo Le	Guard	6	SBL-Y	RI-7	Polymerization Preparation×4｜White Horse Kohl×8

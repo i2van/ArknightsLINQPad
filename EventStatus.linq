@@ -31,42 +31,34 @@ void Main()
 		// TODO: Specify your level max sanity.
 		SanityPerPrime = 135,
 		// TODO: Specify event's in-game date and time end.
-		EventEndDate   = new DateOnly(Year.Now, Month.Nov, Day.OfMonth(15)),
+		EventEndDate   = new DateOnly(Year.Now, Month.Dec, Day.OfMonth(24)),
 		EventEndTime   = new TimeOnly(Hour.OfDay(3), Minute.OfHour(59)),
 		// TODO: Specify in-game UTC offset.
 		UtcOffset      = FromHours(-7),
 		// TODO: Copy and paste current event data from EventData.Value below. Remove item(s) when done.
 		Event          = new Event
 		{
-			[new("The_Masses'_Travels/Rerun#Sweet_Dream_Hall", "The Masses' Travels Rerun", "Enlightened_Pacifier")] = new("""
-			// The Masses' Travels Rerun
-			250		Sankta Miksaparato's Token
-			300		Sankta Miksaparato's Token
-			350		Sankta Miksaparato's Token
-			400		Sankta Miksaparato's Token
-			450		Sankta Miksaparato's Token
-			150	3	Headhunting Permit
-			100		Polymerization Preparation
-			30	3	Polymerized Gel
-			40	3	Crystalline Circuit
-			45	3	Cyclicene Prefab
-			90		Painted Wooden Wall
-			80		Large Rifle Display Rack
-			70		Small Handgun Display Case
-			50		Storage Rack
-			45		Display Light
-			15	5	Integrated Device
-			12	5	Compound Cutting Fluid
-			7	20	LMD
+			[new("Bolívar_Diagnosed#Holographic_Restorer", "Bolívar Diagnosed", "Undigested_Chyme")] = new("""
+			// Bolívar Diagnosed
+			350		Holiday HDm25
+			10	7	Information Fragment
+			100	2	Module Data Block
+			30	8	Data Supplement Instrument
+			10	40	Data Supplement Stick
+			200		Polymerization Preparation
+			65		Chip Catalyst
+			50	2	Orirock Concentration
+			25	4	Transmuted Salt
+			25	4	Liquefied High-Energy Gas
+			5	10	LMD
 			5	5	Strategic Battle Record
-			3	10	Tactical Battle Record
-			1	20	Frontline Battle Record
-			4	10	Skill Summary - 3
-			2	20	Skill Summary - 2
-			3	8	Sugar
-			3	8	Polyester
-			3	8	Oriron
-			6	5	Defender Chip
+			5	5	Tactical Battle Record
+			6	5	Skill Summary - 3
+			6	5	Skill Summary - 2
+			4	5	Pure Gold
+			6	5	Oriron
+			30	5	Recruitment Permit
+			4	10	Furniture Part
 			""")
 		}
 	};
@@ -532,6 +524,29 @@ static class EventData
 		2	200	Furniture Part
 		"""),
 
+		[new("Bolívar_Diagnosed#Holographic_Restorer", "Bolívar Diagnosed", "Undigested_Chyme")] = new("""
+		// Bolívar Diagnosed
+		350		Holiday HDm25
+		10	7	Information Fragment
+		100	2	Module Data Block
+		30	8	Data Supplement Instrument
+		10	40	Data Supplement Stick
+		200		Polymerization Preparation
+		65		Chip Catalyst
+		50	2	Orirock Concentration
+		25	4	Transmuted Salt
+		25	4	Liquefied High-Energy Gas
+		5	10	LMD
+		5	5	Strategic Battle Record
+		5	5	Tactical Battle Record
+		6	5	Skill Summary - 3
+		6	5	Skill Summary - 2
+		4	5	Pure Gold
+		6	5	Oriron
+		30	5	Recruitment Permit
+		4	10	Furniture Part
+		"""),
+
 		[new("Critical_Phase_Transition#Unlicensed_Clinic", "Critical Phase Transition", "Factory_Vouchers")] = new("""
 		// Critical Phase Transition
 		500		Sing a Song
@@ -799,37 +814,6 @@ static class EventData
 		6	5	Guard Chip
 		6	5	Specialist Chip
 		2	200	Furniture Part
-		"""),
-
-		[new("The_Masses'_Travels/Rerun#Sweet_Dream_Hall", "The Masses' Travels Rerun", "Enlightened_Pacifier")] = new("""
-		// The Masses' Travels Rerun
-		250		Sankta Miksaparato's Token
-		300		Sankta Miksaparato's Token
-		350		Sankta Miksaparato's Token
-		400		Sankta Miksaparato's Token
-		450		Sankta Miksaparato's Token
-		150	3	Headhunting Permit
-		100		Polymerization Preparation
-		30	3	Polymerized Gel
-		40	3	Crystalline Circuit
-		45	3	Cyclicene Prefab
-		90		Painted Wooden Wall
-		80		Large Rifle Display Rack
-		70		Small Handgun Display Case
-		50		Storage Rack
-		45		Display Light
-		15	5	Integrated Device
-		12	5	Compound Cutting Fluid
-		7	20	LMD
-		5	5	Strategic Battle Record
-		3	10	Tactical Battle Record
-		1	20	Frontline Battle Record
-		4	10	Skill Summary - 3
-		2	20	Skill Summary - 2
-		3	8	Sugar
-		3	8	Polyester
-		3	8	Oriron
-		6	5	Defender Chip
 		""")
 	});
 }

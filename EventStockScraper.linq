@@ -9,7 +9,7 @@
 
 // TODO: Specify the event URI including /Rerun if present.
 var eventUri = """
-The Masses' Travels Rerun
+Bolívar Diagnosed
 """
 	.Trim()
 	.Replace(" Rerun", "/Rerun")
