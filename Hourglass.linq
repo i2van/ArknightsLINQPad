@@ -13,6 +13,7 @@
   <Namespace>Avalonia.VisualTree</Namespace>
   <Namespace>System.Collections.ObjectModel</Namespace>
   <Namespace>System.ComponentModel</Namespace>
+  <Namespace>System.Text.Json</Namespace>
   <Namespace>System.Threading.Tasks</Namespace>
 </Query>
 
@@ -135,7 +136,11 @@ void Main()
 	var autoClearTitleCheckBoxThickness = new Thickness(0, 0, 0, -checkBoxVerticalSpacing);
 	var autoClearLoopCheckBoxThickness  = new Thickness(0, 0, 0, -checkBoxVerticalSpacing);
 
-	var titleHistory = new SortedSet<string>(StringComparer.CurrentCultureIgnoreCase);
+	var titleHistoryPath = Util.CurrentQueryPath is { } queryPath
+		? Path.ChangeExtension(queryPath, ".json")
+		: null;
+
+	var titleHistory = new SortedSet<string>(LoadTitleHistory(), StringComparer.CurrentCultureIgnoreCase);
 
 	// Controls.
 
@@ -680,6 +685,50 @@ void Main()
 	{
 		titleHistory.Remove(title);
 		titleHistory.Add(title);
+
+		SaveTitleHistory();
+	}
+
+	IEnumerable<string> LoadTitleHistory()
+	{
+		try
+		{
+			if(titleHistoryPath is not null)
+			{
+				return (JsonSerializer.Deserialize<HourglassSettings>(File.ReadAllText(titleHistoryPath))?.AnyTitles ?? [])
+					.Where(static title => !string.IsNullOrWhiteSpace(title))
+					.Select(static title => title.Trim());
+			}
+		}
+		catch(Exception e) when (e is FileNotFoundException or JsonException)
+		{
+		}
+		catch(Exception e) when (e is IOException or UnauthorizedAccessException)
+		{
+			// Do not overwrite the existing history that could not be read.
+			titleHistoryPath = null;
+		}
+
+		return [];
+	}
+
+	void SaveTitleHistory()
+	{
+		if(titleHistoryPath is null)
+		{
+			return;
+		}
+
+		try
+		{
+			var tempTitleHistoryPath = titleHistoryPath + ".tmp";
+
+			File.WriteAllText(tempTitleHistoryPath, JsonSerializer.Serialize(new HourglassSettings([.. titleHistory]), new JsonSerializerOptions { WriteIndented = true }));
+			File.Move(tempTitleHistoryPath, titleHistoryPath, overwrite: true);
+		}
+		catch(Exception e) when (e is IOException or UnauthorizedAccessException)
+		{
+		}
 	}
 
 	string GetSelectedItemHeader() =>
@@ -772,6 +821,9 @@ sealed record TimerPreset(string Name, string Timer)
 	public override string ToString() =>
 		$"{Name} ⏰ {Timer}";
 }
+
+// Persisted next to this script as Hourglass.json.
+sealed record HourglassSettings(string[]? AnyTitles);
 
 void OnInit()
 {

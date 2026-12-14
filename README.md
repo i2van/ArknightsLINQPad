@@ -78,6 +78,17 @@ Launch [Arknights](https://arknights.wiki.gg) countdown timers using the [Hourgl
 * [Hourglass FAQ](https://github.com/i2van/hourglass/blob/develop/FAQ.md)
 * [Hourglass command-line reference](https://github.com/i2van/hourglass/blob/develop/Hourglass/Resources/Usage.txt)
 
+Custom titles used on the `Any` tab are available from the title context menu and are persisted to the `Hourglass.json` file next to the script:
+
+```json
+{
+  "AnyTitles": [
+    "Title 1",
+    "Title 2"
+  ]
+}
+```
+
 ![Hourglass.linq](img/Hourglass.png)
 
 ### [`OperationStrategies.linq`](https://github.com/i2van/ArknightsLINQPad/blob/main/OperationStrategies.linq)
