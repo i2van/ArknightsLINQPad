@@ -31,34 +31,42 @@ void Main()
 		// TODO: Specify your level max sanity.
 		SanityPerPrime = 135,
 		// TODO: Specify event's in-game date and time end.
-		EventEndDate   = new DateOnly(Year.Now, Month.Dec, Day.OfMonth(24)),
+		EventEndDate   = new DateOnly(Year.Now, Month.Jan, Day.OfMonth(5)),
 		EventEndTime   = new TimeOnly(Hour.OfDay(3), Minute.OfHour(59)),
 		// TODO: Specify in-game UTC offset.
 		UtcOffset      = FromHours(-7),
 		// TODO: Copy and paste current event data from EventData.Value below. Remove item(s) when done.
 		Event          = new Event
 		{
-			[new("Bolívar_Diagnosed#Holographic_Restorer", "Bolívar Diagnosed", "Undigested_Chyme")] = new("""
-			// Bolívar Diagnosed
-			350		Holiday HDm25
-			10	7	Information Fragment
-			100	2	Module Data Block
-			30	8	Data Supplement Instrument
-			10	40	Data Supplement Stick
-			200		Polymerization Preparation
-			65		Chip Catalyst
-			50	2	Orirock Concentration
-			25	4	Transmuted Salt
-			25	4	Liquefied High-Energy Gas
-			5	10	LMD
+			[new("Act_or_Die/Rerun#Studio_Self-Service_Bar", "Act or Die Rerun", "Phantom_of_the_Studio")] = new("""
+			// Act or Die Rerun
+			200		Miss.Christine's Token
+			240		Miss.Christine's Token
+			280		Miss.Christine's Token
+			320		Miss.Christine's Token
+			360		Miss.Christine's Token
+			150	3	Headhunting Permit
+			100		Crystalline Electronic Unit
+			30	3	Polymerized Gel
+			30	3	Transmuted Salt Agglomerate
+			45	3	Cyclicene Prefab
+			50		Director's Chair
+			65		Prop Trolley
+			75		Small Prop Rack
+			80		Large Ceiling Light
+			85		Red Curtain Backdrop (Side)
+			8	5	Polyester Pack
+			10	5	Crystalline Component
+			7	20	LMD
 			5	5	Strategic Battle Record
-			5	5	Tactical Battle Record
-			6	5	Skill Summary - 3
-			6	5	Skill Summary - 2
-			4	5	Pure Gold
-			6	5	Oriron
-			30	5	Recruitment Permit
-			4	10	Furniture Part
+			3	10	Tactical Battle Record
+			1	20	Frontline Battle Record
+			4	10	Skill Summary - 3
+			2	20	Skill Summary - 2
+			3	8	Sugar
+			3	8	Oriron
+			3	8	Polyketon
+			6	5	Caster Chip
 			""")
 		}
 	};
@@ -265,7 +273,7 @@ abstract class TimePart<T> where T : TimePart<T>
 
 sealed class Year : TimePart<Year>
 {
-	public const int Now = 2026;
+	public const int Now = 2027;
 
 	private Year(int year)
 		: base(nameof(Year), year, Now, Now+1)
@@ -446,40 +454,35 @@ static class EventData
 			Key is (EventURI#EventStock, EventName, EventCurrency)
 		*/
 
-		[new("Act_or_Die#Studio_Self-Service_Bar", "Act or Die", "Phantom_of_the_Studio")] = new("""
-		// Act or Die
+		[new("Act_or_Die/Rerun#Studio_Self-Service_Bar", "Act or Die Rerun", "Phantom_of_the_Studio")] = new("""
+		// Act or Die Rerun
 		200		Miss.Christine's Token
 		240		Miss.Christine's Token
 		280		Miss.Christine's Token
 		320		Miss.Christine's Token
 		360		Miss.Christine's Token
-		500		Afternoon Teatime
 		150	3	Headhunting Permit
-		75	2	Module Data Block
-		100	5	Nucleic Crystal Sinter
-		25	10	Orirock Concentration
-		35	10	Grindstone Pentahydrate
-		35	10	Cutting Fluid Solution
+		100		Crystalline Electronic Unit
+		30	3	Polymerized Gel
+		30	3	Transmuted Salt Agglomerate
+		45	3	Cyclicene Prefab
 		50		Director's Chair
 		65		Prop Trolley
 		75		Small Prop Rack
 		80		Large Ceiling Light
 		85		Red Curtain Backdrop (Side)
-		15	10	Data Supplement Instrument
-		5	60	Data Supplement Stick
-		8	15	Sugar Pack
-		10	10	Aketon
-		7	100	LMD
-		5	25	Strategic Battle Record
-		3	50	Tactical Battle Record
-		1	120	Frontline Battle Record
-		4	25	Skill Summary - 3
-		2	50	Skill Summary - 2
-		2	25	Orirock Cube
-		3	25	Polyester
-		3	25	Polyketon
+		8	5	Polyester Pack
+		10	5	Crystalline Component
+		7	20	LMD
+		5	5	Strategic Battle Record
+		3	10	Tactical Battle Record
+		1	20	Frontline Battle Record
+		4	10	Skill Summary - 3
+		2	20	Skill Summary - 2
+		3	8	Sugar
+		3	8	Oriron
+		3	8	Polyketon
 		6	5	Caster Chip
-		2	200	Furniture Part
 		"""),
 
 		[new("Ato#Vintage_Bazaar", "Ato", "Performer_Meeting_Chuusen-ken")] = new("""
@@ -522,29 +525,6 @@ static class EventData
 		4	40	Device
 		6	5	Vanguard Chip
 		2	200	Furniture Part
-		"""),
-
-		[new("Bolívar_Diagnosed#Holographic_Restorer", "Bolívar Diagnosed", "Undigested_Chyme")] = new("""
-		// Bolívar Diagnosed
-		350		Holiday HDm25
-		10	7	Information Fragment
-		100	2	Module Data Block
-		30	8	Data Supplement Instrument
-		10	40	Data Supplement Stick
-		200		Polymerization Preparation
-		65		Chip Catalyst
-		50	2	Orirock Concentration
-		25	4	Transmuted Salt
-		25	4	Liquefied High-Energy Gas
-		5	10	LMD
-		5	5	Strategic Battle Record
-		5	5	Tactical Battle Record
-		6	5	Skill Summary - 3
-		6	5	Skill Summary - 2
-		4	5	Pure Gold
-		6	5	Oriron
-		30	5	Recruitment Permit
-		4	10	Furniture Part
 		"""),
 
 		[new("Critical_Phase_Transition#Unlicensed_Clinic", "Critical Phase Transition", "Factory_Vouchers")] = new("""
